@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Code Features - front-end effects</title>
+  <title>Code Features by MicroFox - front-end effects</title>
+  <meta name="description" content="Front-end effects and landing-page experiments by MicroFox, a Melbourne studio for small business automation, IT and websites.">
   <style>
     body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: #0f0f14; color: #eee; }
     header { padding: 48px 24px 24px; max-width: 1100px; margin: auto; }
@@ -11,13 +12,22 @@
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding: 0 24px 64px; max-width: 1100px; margin: auto; }
     .card { display: block; padding: 20px; border-radius: 14px; background: #1a1a22; color: #fff; text-decoration: none; border: 1px solid #2a2a35; transition: transform .2s, border-color .2s; }
     .card:hover { transform: translateY(-3px); border-color: #9e00cb; }
+    header p { color: #b9b9c6; max-width: 760px; }
+    header a { color: #c66bff; }
+    .by { margin: 0 0 16px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: #8a8aa0 !important; }
+    footer { text-align: center; padding: 0 24px 48px; color: #77778a; font-size: 14px; }
+    footer a { color: #c66bff; }
     .card small { display: block; color: #888; margin-top: 6px; word-break: break-all; }
   </style>
 </head>
 <body>
   <header>
     <h1>Code Features</h1>
+    <p class="by">by <a href="https://microfox.au/" target="_blank" rel="noopener">MicroFox</a> &middot; Melbourne</p>
     <p>A collection of front-end effects and landing-page experiments: parallax, 3D scroll scenes, tilt, hover and scroll animations. Open any card to see the demo.</p>
+    <p>MicroFox builds websites, online stores and the small programs behind them for Australian small businesses &mdash;
+      this is our playground for the motion and 3D ideas that end up in client work. Want something like this on your site?
+      <a href="https://microfox.au/contact/" target="_blank" rel="noopener">Get in touch</a>.</p>
   </header>
   <main class="grid">
       <a class="card" href="3d-parallax-website-in-javascript-main/index.html"><span>3D Parallax Website In Javascript</span><small>3d-parallax-website-in-javascript-main/index.html</small></a>
@@ -39,5 +49,6 @@
       <a class="card" href="scrolling-3d-scene-website/html/index.html"><span>Scrolling 3D Scene Website</span><small>scrolling-3d-scene-website/html/index.html</small></a>
       <a class="card" href="showcase-3d-effect/ready-html/index.html"><span>Showcase 3D Effect</span><small>showcase-3d-effect/ready-html/index.html</small></a>
   </main>
+  <footer>Made by <a href="https://microfox.au/" target="_blank" rel="noopener">MicroFox</a> &mdash; small business automation, IT &amp; websites, Melbourne.</footer>
 </body>
 </html>

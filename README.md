@@ -1,4 +1,7 @@
-# Code Features
+# Code Features by MicroFox
+
+By [MicroFox](https://microfox.au/) - a Melbourne studio for small business automation, IT and websites.
+Live demos: https://dvbels.github.io/Code-Features/
 
 Front-end effects and landing-page experiments: parallax, 3D scroll scenes, tilt, hover and scroll
 animations, draggable galleries and more. Plain HTML, CSS and JavaScript - open `index.html` for a list
